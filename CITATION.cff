@@ -9,8 +9,8 @@ authors:
 repository-code: 'https://github.com/avalonreset/legends-empire'
 url: 'https://github.com/avalonreset/legends-empire'
 license: MIT
-version: 0.4.3
-date-released: '2026-11-22'
+version: 0.4.4
+date-released: "2026-12-02"
 keywords:
   - obsidian
   - claude-code
