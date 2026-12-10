@@ -67,4 +67,3 @@ the designs are theirs.
 **Upstream origin:** https://github.com/AgriciDaniel/claude-obsidian
 **Upstream author:** AgriciDaniel / AI Marketing Hub
 **License:** MIT (see [LICENSE](LICENSE))
-**Community early-access mirror (Pro):** https://github.com/AI-Marketing-Hub
