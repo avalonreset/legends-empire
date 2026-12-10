@@ -587,7 +587,11 @@ class CanonicalPolicyTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         package_match = re.search(r'^__version__ = "([^"]+)"$', package_source, re.M)
         citation_version = re.search(r"^version: ([^\s]+)$", citation, re.M)
-        citation_date = re.search(r"^date-released: '([^']+)'$", citation, re.M)
+        # CITATION.cff is YAML: the date may be single-quoted, double-quoted
+        # or bare. Require a matching quote pair and an ISO date either way.
+        citation_date = re.search(
+            r"""^date-released: (['"]?)(\d{4}-\d{2}-\d{2})\1$""", citation, re.M
+        )
         self.assertIsNotNone(package_match)
         self.assertIsNotNone(citation_version)
         self.assertIsNotNone(citation_date)
@@ -599,7 +603,7 @@ class CanonicalPolicyTests(unittest.TestCase):
         self.assertEqual(version, package_match.group(1))
         self.assertEqual(version, citation_version.group(1))
         self.assertIn(
-            f"## [{version}] - {citation_date.group(1)}",
+            f"## [{version}] - {citation_date.group(2)}",
             changelog,
         )
         self.assertIn(
