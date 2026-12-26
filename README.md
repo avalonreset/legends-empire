@@ -7,7 +7,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-ff0000?style=flat-square&labelColor=000000)](docs/install-guide.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff0000?style=flat-square&labelColor=000000)](LICENSE)
 
-[![CTO Legends Module](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/legends-empire) **Live module spec & agent handoff:** [cto-legends.com/modules/legends-empire](https://cto-legends.com/modules/legends-empire) | **Free AI readiness grader:** [cto-legends.com/grade](https://cto-legends.com/grade)
+[![cto-legends module](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/legends-empire) **Live module spec & agent handoff:** [cto-legends.com/modules/legends-empire](https://cto-legends.com/modules/legends-empire) | **Free AI readiness grader:** [cto-legends.com/grade](https://cto-legends.com/grade)
 
 Every coding agent session begins with amnesia unless your agent has a durable memory it cannot corrupt. Point a raw assistant directly at your folder of notes and it will edit files in place, break wikilinks, bloat startup instructions, and blend invented summaries straight into primary research.
 
@@ -15,7 +15,7 @@ Every coding agent session begins with amnesia unless your agent has a durable m
 
 `legends-empire` turns any local Markdown folder into a structured Empire vault and source-cited AI agent memory. You speak to your agent in plain english, and `legends-empire` keeps raw evidence quarantined from synthesized wiki notes, organizes your digital reality across seven provinces you actually own, and protects every file write behind a previewed, hash-locked transaction.
 
-**Specification & governance guide:** [cto-legends.com/modules/legends-empire](https://cto-legends.com/modules/legends-empire) · [AI Agent Governance With Green-Yellow-Red Tool Gates](https://cto-legends.com/blog?post=ai-agent-governance)
+**Specification & governance guide:** [cto-legends.com/modules/legends-empire](https://cto-legends.com/modules/legends-empire) · [AI Agent Governance With Green-Yellow-Red Tool Gates](https://cto-legends.com/blog/ai-agent-governance)
 
 <p align="center"><img src="assets/cards/r1/slot-1-agent-handoff.svg" width="100%" alt="Agent handoff: paste this into Claude Code, Codex, or any coding agent and it does the setup"></p>
 
@@ -188,5 +188,5 @@ Running a company and want this vault architecture and agent stack applied direc
 
 **Specification & benchmarks on cto-legends.com:**
 - **Module specification & architecture matrix:** [cto-legends.com/modules/legends-empire](https://cto-legends.com/modules/legends-empire)
-- **Related engineering dispatches:** [AI Agent Governance: Markdown Knowledge Base & Vault Architecture](https://cto-legends.com/blog?post=ai-agent-governance) · [How to Choose MCP vs CLI Tools Without Context Bloat](https://cto-legends.com/blog?post=mcp-vs-cli) · [How to Vet an AI Implementation Consultant in 15 Minutes](https://cto-legends.com/blog?post=ai-implementation-consultant)
-- **Ecosystem hub:** [cto-legends.com/home](https://cto-legends.com/home)
+- **Related engineering dispatches:** [AI Agent Governance: Markdown Knowledge Base & Vault Architecture](https://cto-legends.com/blog/ai-agent-governance) · [How to Choose MCP vs CLI Tools Without Context Bloat](https://cto-legends.com/blog/mcp-vs-cli) · [How to Vet an AI Implementation Consultant in 15 Minutes](https://cto-legends.com/blog/ai-implementation-consultant)
+- **Ecosystem hub:** [cto-legends.com](https://cto-legends.com/)
